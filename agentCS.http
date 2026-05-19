@@ -1,0 +1,6 @@
+@agentCS_HostAddress = http://localhost:5159
+
+GET {{agentCS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

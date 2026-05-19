@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>agentCS</name>
+    </assembly>
+    <members>
+        <member name="T:agentCS.Migrations.intit">
+            <inheritdoc />
+        </member>
+        <member name="M:agentCS.Migrations.intit.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:agentCS.Migrations.intit.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:agentCS.Migrations.intit.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:agentCS.API.Controllers.AdminPaymentsController">
+            <summary>
+            Admin payment management and refund endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.AdminPaymentsController.GetAllPayments">
+            <summary>
+            Get all payments in the system (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.AdminPaymentsController.RefundPayment(System.Int32,agentCS.Application.DTOs.RefundRequest)">
+            <summary>
+            Process full refund for a payment (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.AdminPaymentsController.PartialRefundPayment(System.Int32,agentCS.Application.DTOs.PartialRefundRequest)">
+            <summary>
+            Process partial refund for a payment (Admin only)
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.AuthController">
+            <summary>
+            Authentication and authorization endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.AuthController.Register(agentCS.Application.DTOs.RegisterRequest)">
+            <summary>
+            Register a new user
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.AuthController.Login(agentCS.Application.DTOs.LoginRequest)">
+            <summary>
+            Login with email and password
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.MenuItemsController">
+            <summary>
+            Menu item management endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.GetMenuItemsByRestaurant(System.Int32)">
+            <summary>
+            Get all menu items for a restaurant (public)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.GetAvailableMenuItems(System.Int32)">
+            <summary>
+            Get available menu items for a restaurant (public)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.GetMenuItemById(System.Int32)">
+            <summary>
+            Get menu item by ID (public)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.CreateMenuItem(System.Int32,agentCS.Application.DTOs.CreateMenuItemRequest)">
+            <summary>
+            Create menu item (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.UpdateMenuItem(System.Int32,agentCS.Application.DTOs.UpdateMenuItemRequest)">
+            <summary>
+            Update menu item (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.DeleteMenuItem(System.Int32)">
+            <summary>
+            Delete menu item (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.MenuItemsController.UpdateMenuItemAvailability(System.Int32,agentCS.Application.DTOs.UpdateMenuItemAvailabilityRequest)">
+            <summary>
+            Update menu item availability (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.OrdersController">
+            <summary>
+            Order management endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.GetOrders">
+            <summary>
+            Get all orders - Customers see own orders, Admins see all
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.GetOrderById(System.Int32)">
+            <summary>
+            Get order by ID
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.PlaceOrder(agentCS.Application.DTOs.CreateOrderRequest)">
+            <summary>
+            Place a new order (Customer only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.GetRestaurantOrders(System.Int32)">
+            <summary>
+            Get orders for restaurant (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.UpdateOrderStatus(System.Int32,agentCS.Application.DTOs.UpdateOrderStatusRequest)">
+            <summary>
+            Update order status (RestaurantOwner or Admin)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.OrdersController.CancelOrder(System.Int32)">
+            <summary>
+            Cancel order (Customer only - can only cancel pending/accepted orders)
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.PaymentsController">
+            <summary>
+            Payment processing and tracking endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.PaymentsController.GetPaymentByOrder(System.Int32)">
+            <summary>
+            Get payment by order ID (Customer or Admin)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.PaymentsController.GetPaymentById(System.Int32)">
+            <summary>
+            Get payment by payment ID (Customer or Admin)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.PaymentsController.PayOrder(System.Int32)">
+            <summary>
+            Process payment for an order (Customer only)
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.RestaurantsController">
+            <summary>
+            Restaurant management endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.GetAllRestaurants">
+            <summary>
+            Get all approved restaurants (public)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.GetRestaurantById(System.Int32)">
+            <summary>
+            Get restaurant by ID (public)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.CreateRestaurant(agentCS.Application.DTOs.CreateRestaurantRequest)">
+            <summary>
+            Create a new restaurant (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.UpdateRestaurant(System.Int32,agentCS.Application.DTOs.UpdateRestaurantRequest)">
+            <summary>
+            Update restaurant (Owner only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.ApproveRestaurant(System.Int32,agentCS.Application.DTOs.RestaurantApprovalRequest)">
+            <summary>
+            Approve or reject restaurant (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.RestaurantsController.GetMyRestaurants">
+            <summary>
+            Get restaurants owned by current user (RestaurantOwner only)
+            </summary>
+        </member>
+        <member name="T:agentCS.API.Controllers.UsersController">
+            <summary>
+            Admin user management endpoints
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.UsersController.GetAllUsers">
+            <summary>
+            Get all users (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.UsersController.GetUserById(System.String)">
+            <summary>
+            Get user by ID (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.UsersController.DeactivateUser(System.String)">
+            <summary>
+            Deactivate user (Admin only)
+            </summary>
+        </member>
+        <member name="M:agentCS.API.Controllers.UsersController.ReactivateUser(System.String)">
+            <summary>
+            Reactivate user (Admin only)
+            </summary>
+        </member>
+    </members>
+</doc>
